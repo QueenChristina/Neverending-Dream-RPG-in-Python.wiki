@@ -15,3 +15,5 @@ Let's enjoy this journey together.
 * Art as beautiful as Stardew Valley
 * Story as intriguing as Omori
 * Story as mind blowing as, and music as heartfelt and cozy as Undertale
+
+Concept art will be added soon. Navigate the side bar for more pages.
