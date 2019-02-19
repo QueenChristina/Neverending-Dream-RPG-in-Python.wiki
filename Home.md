@@ -1,8 +1,10 @@
-Welcome to the Neverending Dream: RPG made in Python wiki!
+&emsp; Welcome to the Neverending Dream (RPG made in Python) wiki!
 
-This is the story of a boy who cannot tell the difference between dream and reality. Please look forward to the pixel art, animations, and gameplay.
+&emsp; This is the story of a boy who cannot tell the difference between dream and reality. Please look forward to the pixel art, animations, and gameplay.
 
-I will be updating progress on my RPG occasionally.
+&emsp; I will be updating progress on my RPG occasionally.
+
+<img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Gif%20Player%20Walk%20Cycle.gif" align="center" title="Player Walk Cycle">
 
 # Inspirations
 _2/9/19_ <br>
