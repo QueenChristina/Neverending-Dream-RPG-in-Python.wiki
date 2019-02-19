@@ -18,6 +18,6 @@ Let's enjoy this journey together.
 * Pixel art as beautiful as Stardew Valley
 * Story as intriguing as Omori <br>
 &emsp; > Make a website like this: http://www.omori-game.com/ once finished with base art and concept using HTML, CSS, and JS (which I know the basics of already)
-* Story as mind blowing as, and music as heartfelt and cozy as Undertale
+* Characters as quirky as, and music as heartfelt and cozy as Undertale
 
 Concept art will be added soon. Navigate the side bar for more pages.
