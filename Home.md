@@ -1,17 +1,18 @@
 &emsp; Welcome to the Neverending Dream (RPG made in Python) wiki!
 
-&emsp; This is the story of a boy who cannot tell the difference between dream and reality. Please look forward to the pixel art, animations, and gameplay.
-
-&emsp; I will be updating progress on my RPG occasionally.
+&emsp; I will be updating progress on my RPG occasionally. Please look forward to the pixel art, animations, and gameplay.
 
 <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Gif%20Player%20Walk%20Cycle.gif" align="center" title="Player Walk Cycle">
 
+# About
+&emsp; <b> Neverending Dream </b> is an RPG made in Python about a boy who ignores reality for dreams. He has a cat that he loves, but feels the "real" world is boring, gray, and empty. In his dreams, however, friends are lovable and the world is colorful and fun. Ultimately, he must decide between the real world and dream world, as one world suffers the more he stays in the other. 
+
 # Inspirations
 _2/9/19_ <br>
-&emsp; I came across the Omori trailer again, and was inspired to create a psychological RPG. Unfortunately, I can't install Unity (a game engine) because my little computer cannot handle such a large program size, and other game engines cost money while also being limited in functionality. Thus, I decided to use Python 3.6. I knew some basics of Python 3.6 already, but I am practically a stranger to anything beyond the basics,  including Pygame. However, I am up to the challenge of learning! I hope that I can finish this year with a hundred times more knowledge than when I began it!
+&emsp; I came across the Omori trailer again, and was inspired to create a surreal psychological RPG. Unfortunately, I can't install Unity (a game engine) because my little computer cannot handle such a large program size, and other game engines cost money while also being limited in functionality. Thus, I decided to use Python 3.6. I knew some basics of Python 3.6 already, but I am practically a stranger to anything beyond the basics,  including Pygame. However, I am up to the challenge of learning! I hope that I can finish this year with a hundred times more knowledge than when I began it!
 Let's enjoy this journey together. 
 
-<br> &emsp; If you have any suggestions, questions, tips, or even if you just want to chat with me, please do so! I'd always love to talk about my projects. :3 
+<br> &emsp; If you have any suggestions, questions, or even if you just want to chat with me, please do so! I always love to talk about my projects. And of course, I'd be extremely grateful for any tips to optimize my code.:3 
 <br>
 <br> Some things for me to be inspired by if I ever get into a block:
 * Pixel art as beautiful as Stardew Valley
