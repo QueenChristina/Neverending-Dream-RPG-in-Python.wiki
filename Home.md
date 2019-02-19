@@ -14,8 +14,9 @@ Let's enjoy this journey together.
 <br> &emsp; If you have any suggestions, questions, tips, or even if you just want to chat with me, please do so! I'd always love to talk about my projects. :3 
 <br>
 <br> Some things for me to be inspired by if I ever get into a block:
-* Art as beautiful as Stardew Valley
-* Story as intriguing as Omori
+* Pixel art as beautiful as Stardew Valley
+* Story as intriguing as Omori <br>
+&emsp; > Make a website like this: http://www.omori-game.com/ once finished with base art and concept
 * Story as mind blowing as, and music as heartfelt and cozy as Undertale
 
 Concept art will be added soon. Navigate the side bar for more pages.
