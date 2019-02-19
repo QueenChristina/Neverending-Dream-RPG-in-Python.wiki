@@ -5,7 +5,7 @@ As of _2/16/19_: <br>
 <br>
 <p align="center">
  <br>
-  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Progress%202-16-19.JPG" title="Progress1" width="600" height="500">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%202-16-19.JPG" width="600" height="500">
 </p>
 
 &emsp; New updates coming soon! Let me know if you're interested.
