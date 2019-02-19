@@ -2,7 +2,7 @@
 
 &emsp; I will be updating progress on my RPG occasionally. Please look forward to the pixel art, animations, and gameplay.
 
-<img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Gif%20Player%20Walk%20Cycle.gif" align="center" title="Player Walk Cycle">
+<img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Gif%20Player%20Walk%20Cycle.gif" align="center" title="Player Walk Cycle">
 
 # About
 &emsp; <b> Neverending Dream </b> is an RPG made in Python about a boy who ignores reality for dreams. He has a cat that he loves, but feels the "real" world is boring, gray, and empty otherwise. Everyday he must drag himself out of bed to work at Gener Inc., earning just enough money for a little food and sleep. In his dreams, however, friends are lovable and the world is colorful and fun. Ultimately, he must decide between the real world and dream world, as one world suffers the more he stays in the other. 
