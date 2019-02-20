@@ -1,4 +1,3 @@
-Current Goals
 # Immediate
 * Create concept art and flesh out story, background, concepts
 * Finish a trashy RPG to establish a good handle on Pygame and Python, such as the Sprite class, camera movement
