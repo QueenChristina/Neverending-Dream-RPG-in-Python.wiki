@@ -17,7 +17,7 @@ Let's enjoy this journey together.
 <br> Some things for me to be inspired by if I ever get into a block:
 * Pixel art as beautiful as Stardew Valley
 * Story as intriguing as Omori <br>
-&emsp; > Make a website like this: http://www.omori-game.com/ once finished with base art and concept using HTML, CSS, and JS (which I know the basics of already)
+&emsp; > http://www.omori-game.com/ this website is awesome, though horrible for epilectic peoples
 * Characters as quirky as, and music as heartfelt and cozy as Undertale
 
 Concept art will be added soon. Navigate the side bar for more pages.
