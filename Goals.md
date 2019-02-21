@@ -4,6 +4,7 @@
 * Finish basic skeleton / flow of game
 <br> > Plan out game mechanics, such as game difficulty scaling over playthrough, overall game design, how elements are to be interacted with, how fight scenes work, how mechanics relate to overall story
 <br> > Mechanic for more natural, less repetitive NPC dialogue and more natural friend making process
+<br> >Solve issues
 * Add a progress bar (numerical icons) to each goal: https://shields.io/category/build or https://github.com/badges/shields
 
 # Short Term
