@@ -18,6 +18,7 @@ Let's enjoy this journey together.
 * Pixel art as beautiful as Stardew Valley
 * Story as intriguing as Omori <br>
 &emsp; > http://www.omori-game.com/ this website is awesome, though horrible for epilectic peoples
+* Lighting and music is so beautiful: http://www.nightinthewoods.com/ 
 * Characters as quirky as, and music as heartfelt and cozy as Undertale
 
 Concept art will be added soon. Navigate the side bar for more pages.
