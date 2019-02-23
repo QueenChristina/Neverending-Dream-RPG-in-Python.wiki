@@ -1,7 +1,7 @@
 &emsp; These are some problems that I am encountering as I try to code the game. Some are quite basic, as I am relatively new to Pygame, but I would be grateful for any kind of input! I appreciate any kind of help! Most of these problems I've done extensive research, but still can't find the answer too.
 # Current Problems
 <br>
-&emsp; Problems/questions I encounter that I couldn't find answers to easily online or in books will be posted here to seek help.
+&emsp; Problems/questions I encounter that I couldn't find answers to easily online or in books will be posted here to seek help in addition to issues tab.
 
 # Past Issues (Solved)
 &emsp; Solved problems are put here so I can see how far I've come (and also for future reference)! Hopefully this will also help anyone else with a similar problem.
