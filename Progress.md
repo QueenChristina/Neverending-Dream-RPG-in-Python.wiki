@@ -1,4 +1,5 @@
-As of _2/16/19_: <br>
+<b> <u> 2/16/19: </u> </b>
+<br>
 &emsp; Made player walking animation for front, back, and side, which runs with the arrow or WASD keys. Boundaries have been set so that the player can’t walk off the map. Drawings of objects in room such as calendar, fridge, and cat bowls have been made. Sound such as footsteps plays when player moves and clock ticking background music is set to loop. <br>
 &emsp; Next, I will be turning objects into obstacles the player can’t walk over and adding camera movement to follow the player. Then, I will make objects interactable with mouse click and text boxes.
 <br> &emsp; For now, my <b> goal </b> is to finish making a trash RPG to learn all about Pygame focusing on functionality rather than art or story. After that, I will remake the RPG while focusing on art, aesthetics, and story.
@@ -7,5 +8,9 @@ As of _2/16/19_: <br>
  <br>
   <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%202-16-19.JPG" width="600" height="500">
 </p>
+<br> <br>
+<b> <u> 2/22/19: </u> </b>
+<br>
+&emsp; Created functions that defined obstacles that are impassable to the player, which can be used to draw multiple obstacles in one scene. Done so that I can add as many obstacles as I want in one room with just one line.
 
 &emsp; New updates coming soon! Let me know if you're interested.
