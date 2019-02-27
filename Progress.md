@@ -1,9 +1,9 @@
-<b> <u> 2/22/19: </u> </b>
+<b> <u> 2/26/19: </u> </b>
 <br>
 &emsp; Created my own font and rendered font to screen in text box once space key is pressed.
 <br>
 <p align="center">
-  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%202-26-19.jpg" width="600">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%202-26-19.jpg" width="600" title="2-26-19">
 </p>
 <br> <br>
 
@@ -12,7 +12,7 @@
 &emsp; Created functions that defined obstacles that are impassable to the player, which can be used to draw multiple obstacles in one scene. Done so that I can add as many obstacles as I want in one room with just one line.
 <br>
 <p align="center">
-  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%202-22-19.JPG" width="600">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%202-22-19.JPG" width="600"  title="2-22-19">
 </p>
 <br> <br>
 
@@ -23,7 +23,7 @@
 <br> &emsp; For now, my <b> goal </b> is to finish making a trash RPG to learn all about Pygame focusing on functionality rather than art or story. After that, I will remake the RPG while focusing on art, aesthetics, and story.
 <br>
 <p align="center">
-  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%202-16-19.JPG" width="600">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%202-16-19.JPG" width="600" title="2-16-19">
 </p>
 <br> <br>
 
@@ -32,7 +32,7 @@
 &emsp; Made sprite move with 8 directions and have footstep sounds as well as walking animation play when moving. Background sound loops forever. The Pygame RPG journey begins!
 <br>
 <p align="center">
-  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%202-11-19.JPG" width="600">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%202-11-19.JPG" width="600" title="2-11-19">
 </p>
 <br> <br>
 
