@@ -1,6 +1,7 @@
 &emsp; Welcome to the Neverending Dream (RPG made in Python) wiki!
-
-&emsp; I will be updating progress on my RPG occasionally. Please look forward to the pixel art, animations, and gameplay.
+<br>
+<p align="center">
+<img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Dreaming%20of%20a%20Thousand%20Cranes.png" title="Cover" width="400"> </p>
 
 <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Gif%20Player%20Walk%20Cycle.gif" align="center" title="Player Walk Cycle">
 
