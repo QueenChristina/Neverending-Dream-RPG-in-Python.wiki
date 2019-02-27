@@ -1,5 +1,14 @@
 <b> <u> 2/22/19: </u> </b>
 <br>
+&emsp; Created my own font and rendered font to screen in text box once space key is pressed.
+<br>
+<p align="center">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%202-26-19.jpg" width="600">
+</p>
+<br> <br>
+
+<b> <u> 2/22/19: </u> </b>
+<br>
 &emsp; Created functions that defined obstacles that are impassable to the player, which can be used to draw multiple obstacles in one scene. Done so that I can add as many obstacles as I want in one room with just one line.
 <br>
 <p align="center">
