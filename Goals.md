@@ -13,6 +13,6 @@
 * Establish that I am able to finish the game and understand enough programming to handle all upcoming game mechanisms
 
 # Long Term
-* Plan thoroughly and start Kickstarter campaign after completing a significant amount of RPG, including finalized designs and art
+* Plan thoroughly and start Kickstarter campaign after completing a significant amount of RPG, including finalized designs and art, how to execute responsibilities to any backers, and deciding exactly how to best allocate funds ex. commission for music (soundtrack)
 * Finish Neverending Dream RPG and publish on https://itch.io/ or Steam.
 * Make a website like this: http://www.omori-game.com/ once finished with base art and concept using HTML, CSS, and JS
