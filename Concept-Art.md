@@ -1,6 +1,6 @@
 # Concept
 <p align="center">
-  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Lying%20on%20My%20Bed%20Stargazing%20with%20My%20Friend%2C%20Making%20Flower%20Chains.png" width="600" title="Lying on My Bed Stargazing with My Friend, Making Flower Chains">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Silent%20Night%2C%20Picking%20Flowers%20with%20My%20Friends.png" width="600" title="Lying on My Bed Stargazing with My Friend, Making Flower Chains">
 </p>
 Lying in bed, a field of poppy flowers and wearing a daisy chain made with friends.
 
