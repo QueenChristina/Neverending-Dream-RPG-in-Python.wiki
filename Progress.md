@@ -1,10 +1,49 @@
 <b> <u> 3/3/19: </u> </b>
 <br>
-&emsp; Rendered font animation (one character at a time)with for loop only once by space key or mouse down, and set different frames to be shown of player depending on last direction.
+&emsp; Rendered font animation (one character at a time)with for loop only once by space key or mouse down, and set different frames to be shown of player depending on last direction. Planning to optimize this code more later on.
 <br>
 <p align="center">
   <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%203-3-19.gif" width="600" title="2-26-19">
 </p>
+
+<pre id="tmp" style="display: none"> 
+def message(text):
+    global currentframe, text_finished
+    small_font = pygame.font.Font("PixelFont.ttf", 35)
+    text_surface = small_font.render(text, False, (255, 255, 255))
+    text_box = pygame.image.load('Text Box.png')
+    text_box = pygame.transform.scale(text_box, (DISPLAY_X-10, int(DISPLAY_Y/3)))
+    DISPLAY.blit(text_box, (0, int(2*DISPLAY_Y/3)))
+    print_text = ''
+    start_time = pygame.time.get_ticks()
+    if text_finished == False:
+        for i in text:
+                print_text += i
+                text_surface = small_font.render(print_text, False, (255, 255, 255))
+                DISPLAY.blit(text_surface, (int(DISPLAY_X/18), int(2.2*DISPLAY_Y/3)))
+                text_rect = text_surface.get_rect()
+                pygame.display.update()
+                pygame.time.wait(10)
+                if print_text == text:
+                    text_finished = True
+    elif text_finished == True:
+        text_surface = small_font.render(text, False, (255, 255, 255))
+        DISPLAY.blit(text_surface, (int(DISPLAY_X/18), int(2.2*DISPLAY_Y/3)))        
+        pass
+...
+        if event.type == pygame.KEYDOWN:
+            if event.key == pygame.K_SPACE:
+                text_Toggle = not text_Toggle
+                text_finished = False
+        if event.type == pygame.MOUSEBUTTONDOWN:
+            text_finished = False
+            text_Toggle = not text_Toggle
+...
+    if text_Toggle == True:
+        message("Hello Mr. Pie.")
+    else:
+        pass
+</pre>
 <br> <br>
 
 <b> <u> 2/26/19: </u> </b>
