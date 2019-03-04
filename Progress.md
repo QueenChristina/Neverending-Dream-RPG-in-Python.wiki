@@ -60,7 +60,7 @@ def message(text):
 &emsp; Created functions that defined obstacles that are impassable to the player, which can be used to draw multiple obstacles in one scene. Done so that I can add as many obstacles as I want in one room with just one line.
 <br>
 <p align="center">
-  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%202-22-19.JPG" width="600"  title="2-22-19">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Obstacles%20Demo.gif" width="600"  title="2-22-19">
 </p>
 <br> <br>
 
