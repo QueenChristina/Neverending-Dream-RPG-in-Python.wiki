@@ -3,7 +3,7 @@
 &emsp; Rendered font with animation (one character at a time) only once, and set different frames to be shown of player depending on last direction.
 <br>
 <p align="center">
-  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%202-26-19.jpg" width="600" title="2-26-19">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%203-3-19.gif" width="600" title="2-26-19">
 </p>
 <br> <br>
 
