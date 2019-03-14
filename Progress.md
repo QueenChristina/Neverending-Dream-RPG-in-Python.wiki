@@ -1,3 +1,7 @@
+<b> <u> 3/14/19: </u> </b>
+<br>
+&emsp; Created a _class_ for inanimate objects, which each have a text box that pops up (with the animated text) when the player is near the object and pressing either the space key or clicking the mouse. Player can interact with bed, food bowls, fridge, and calendar, each with a unique description.
+
 <b> <u> 3/3/19: </u> </b>
 <br>
 &emsp; Rendered font animation (one character at a time)with for loop only once by space key or mouse down, and set different frames to be shown of player depending on last direction. Planning to optimize this code more later on.
