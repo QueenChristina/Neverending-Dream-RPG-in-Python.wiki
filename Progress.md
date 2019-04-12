@@ -4,10 +4,14 @@
 I can also just play through an animation once (will be helpful for a cool logo at the beginning or an animated scene), though Python is a bit too slow for my taste when handling the frame rate of displaying very large sized pictures.
 <p align="center">
   <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-11-19%20Movement.gif" width="600" title="2-26-19">
+</p>
 
 <b> <u> 3/14/19: </u> </b>
 <br>
 &emsp; Created a _class_ for inanimate objects, which each have a text box that pops up (with the animated text) when the player is near the object and pressing either the space key or clicking the mouse. Player can interact with bed, food bowls, fridge, and calendar, each with a unique description.
+<p align="center">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%203-14-19.gif" width="600" title="2-26-19">
+</p>
 
 <b> <u> 3/3/19: </u> </b>
 <br>
