@@ -44,3 +44,5 @@ def PointinBox(player_x, player_y, player_rect, obj_x, obj_y, obj_rect, scale):
         return False
 </pre>
 <br>
+<b> <i> 4/12/19 </i> Solved </b>:
+The past me was a dummy: colliderect() is for pygame.sprite.Sprite classes; you couldn't have made this work without first creating a Sprite class for your player.
