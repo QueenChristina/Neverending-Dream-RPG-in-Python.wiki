@@ -1,4 +1,5 @@
 # Immediate
+* Check out Python widgets: https://ipywidgets.readthedocs.io/en/stable/examples/Widget%20Basics.html see if there are any shortcuts I can take
 * Create concept art and flesh out story, background, concepts
 * Finish a trashy RPG to establish a good handle on Pygame and Python, such as the Sprite class, camera movement
 * Finish basic skeleton / flow of game
