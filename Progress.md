@@ -2,7 +2,8 @@
 <br>
 &emsp; Streamlined movement to allow for BOTH looped and one-time-animation movements to points with just one function. Points can now also be moved IN SUCCESSION with just ONE LINE. Each directional movement also corresponds to a certain corresponding animation ex. if the object is moving right, the walk sequence for it moving right plays. This will be useful for enemy animations later on and automated pathways.
 I'm very proud of how easy it will be to implement these animations (JUST ONE LINE!), though the base-code itself can be cleaned up and be more efficient, which I will try to do in the future.
-
+<br>
+Some strange error is making it so that the last 2 frames of a walk sequence are cut off though, I'll have to look into that.
 <pre id="tmp" style="display: none"> 
 self.moveto(dx, dy, [points_to_get_to], loop?)
 
