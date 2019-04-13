@@ -1,107 +1,24 @@
 <b> <u> 4/12/19: </u> </b>
 <br>
 &emsp; Streamlined movement to allow for BOTH looped and one-time-animation movements to points with just one function. Points can now also be moved IN SUCCESSION with just ONE LINE. Each directional movement also corresponds to a certain corresponding animation ex. if the object is moving right, the walk sequence for it moving right plays. This will be useful for enemy animations later on and automated pathways.
-I'm very proud of how easy it will be to implement these animations (JUST ONE LINE!), though the base-code itself still can be cleaned up and be more efficient, which I will try to do in the future.
-<p align="center">
-  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-11-19%20Movement.gif" width="600" title="2-26-19">
-</p>
+I'm very proud of how easy it will be to implement these animations (JUST ONE LINE!), though the base-code itself can be cleaned up and be more efficient, which I will try to do in the future.
 
+<pre id="tmp" style="display: none"> 
+self.moveto(dx, dy, [points_to_get_to], loop?)
+
+For example:
+objPerson.moveto(4, 4, [(50,5), (300, 5), (300, 300), (50, 300)], False)
+</pre>
+
+<p align="center">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-12-19%20Sprites%20Move.gif" width="600" title="2-26-19">
+</p>
 
 <b> <u> 4/10/19: </u> </b>
 <br>
 &emsp; Made movement for sprites, which can be animated too. Different kinds of movement include specifying a point the sprite moves to (multiple points can be designated in succession), moving forever in one direction, and moving back and forth forever. Difficulties included being able to make a sprite move in one direction to a point, and then moving to another point ONLY when previous point has been done with. This was hard as Pygame works with a game loop, so one function in the loop would be called continuously. Very happy I was able to make this work, and now I can just call self.moveto((x,y)) for a sprite to move to a point ONLY when it has finished moving to previous points with just ONE LINE. This will be helpful is I have to animate a scene and sprite move onscreen, with minimal coding of the actual movement.
 I can also just play through an animation once (will be helpful for a cool logo at the beginning or an animated scene), though Python is a bit too slow for my taste when handling the frame rate of displaying very large sized pictures.
 <p align="center">
-<pre id="tmp" style="display: none">
-class Sprite(pygame.sprite.Sprite):
-    def __init__(self, images, size, pos, dx, dy, run_once):
-        pygame.sprite.Sprite.__init__(self)
-        self.index = 0
-        self.run_once = run_once
-        self.done = False
-        self.images = images
-        self.size = size
-        self.x = 0
-        self.y = 0
-        self.dx = dx
-        self.dy = dy
-        self.posx = pos[0]
-        self.posy = pos[1]
-        self.donex = False
-        self.doney = True
-        self.movecounter = 0
-    def moveto(self, newlocations, order):
-        if self.movecounter == order or self.movecounter == (order + 0.5):
-            print ('moving')
-            if (self.posx + self.x) >= (newlocations[0] - abs(self.dx)) and (self.posx + self.x) <= (newlocations[0] + abs(self.dx)):
-                if self.donex == False:
-                    self.movecounter += 0.5
-                    self.donex = True
-            elif (self.posx + self.x) <= newlocations[0]:
-                self.x += self.dx
-                self.donex = False
-                if self.dx < 0:
-                    self.dx *= -1
-            elif (self.posx + self.x) >= newlocations[0]:
-                self.x += self.dx
-                self.donex = False
-                if self.dx > 0:
-                    self.dx *= -1
-            if (self.posy + self.y) >= (newlocations[1] - abs(self.dy)) and (self.posy + self.y) <= (newlocations[1] + abs(self.dy)):
-                if self.doney == False:
-                    self.movecounter += 0.5
-                    self.doney = True
-            elif (self.posy + self.y) <= newlocations[1]:
-                self.y += self.dy
-                self.doney = False
-                if self.dy < 0:
-                    self.dy *= -1
-            elif (self.posy + self.y) >= newlocations[1]:
-                self.y += self.dy
-                self.doney = False
-                if self.dy > 0:
-                    self.dy *= -1
-            return self.x, self.y
-        else:
-            pass
-    def backforth(self, lowlimx, highlimx, lowlimy, highlimy):
-        print (objCalendar.x)
-        if self.dx < 0 and self.x < lowlimx:
-                self.dx *= -1
-        elif self.dx > 0 and self.x > highlimx:
-                self.x = highlimx
-                self.dx *= -1
-        if self.dy < 0 and self.y < lowlimy:
-                self.dy *= -1
-        elif self.dy > 0 and self.y > highlimy:
-                self.y = highlimy
-                self.dy *= -1
-        self.x += self.dx
-        self.y += self.dy
-        return self.x, self.y
-    def animate(self):
-        global currentframe
-        if self.done == True:
-            pass
-        else:
-            currentframe+= 1
-            if currentframe >= animationframe:
-                currentframe = 0
-                if self.run_once == True and self.index >= (len(self.images)-1):
-                    self.done = True
-                self.index =(self.index + 1)% len(self.images)
-    def update(self):
-        self.animate()
-        image = self.images[self.index]
-        image = pygame.transform.scale(image, self.size)
-        DISPLAY.blit(image, (self.posx + self.x, self.posy + self.y))
-...
-while True:
-...
-    objCalendar.moveto((500, 300), 0)
-    objCalendar.moveto((300, 80), 1)
-    objCalendar.moveto((500, 300), 2)
-</pre>
   <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-11-19%20Movement.gif" width="600" title="2-26-19">
 </p>
 
