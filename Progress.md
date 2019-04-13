@@ -1,3 +1,12 @@
+<b> <u> 4/12/19: </u> </b>
+<br>
+&emsp; Streamlined movement to allow for BOTH looped and one-time-animation movements to points with just one function. Points can now also be moved IN SUCCESSION with just ONE LINE. Each directional movement also corresponds to a certain corresponding animation ex. if the object is moving right, the walk sequence for it moving right plays. This will be useful for enemy animations later on and automated pathways.
+I'm very proud of how easy it will be to implement these animations (JUST ONE LINE!), though the base-code itself still can be cleaned up and be more efficient, which I will try to do in the future.
+<p align="center">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-11-19%20Movement.gif" width="600" title="2-26-19">
+</p>
+
+
 <b> <u> 4/10/19: </u> </b>
 <br>
 &emsp; Made movement for sprites, which can be animated too. Different kinds of movement include specifying a point the sprite moves to (multiple points can be designated in succession), moving forever in one direction, and moving back and forth forever. Difficulties included being able to make a sprite move in one direction to a point, and then moving to another point ONLY when previous point has been done with. This was hard as Pygame works with a game loop, so one function in the loop would be called continuously. Very happy I was able to make this work, and now I can just call self.moveto((x,y)) for a sprite to move to a point ONLY when it has finished moving to previous points with just ONE LINE. This will be helpful is I have to animate a scene and sprite move onscreen, with minimal coding of the actual movement.
