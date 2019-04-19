@@ -1,9 +1,9 @@
-<b> <u> 4/12/19: </u> </b>
+<b> <u> 4/18/19: </u> </b>
 <br>
 &emsp; Split up my original file into multiple files by module to make reading the code easier. Starting to combine the animations and original rpg features together; can animate or loop background characters or objects while also allowing the player to move around by arrow keys. Fixed a small issue with self.changeimage()'s index being out of range due to frame not changing to current direction's animation sequence.
 
 <p align="center">
-  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-18-19.gif" width="600" title="2-26-19">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-18-19.gif" width="600" title="4-18-19">
 </p>
 
 <b> <u> 4/12/19: </u> </b>
@@ -18,7 +18,7 @@ objPerson.moveto(4, 4, [(50,5), (300, 5), (300, 300), (50, 300)], False)
 </pre>
 
 <p align="center">
-  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-12-19%20Sprites%20Move.gif" width="600" title="2-26-19">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-12-19%20Sprites%20Move.gif" width="600" title="4-12-19">
 </p>
 
 <b> <u> 4/10/19: </u> </b>
@@ -26,14 +26,14 @@ objPerson.moveto(4, 4, [(50,5), (300, 5), (300, 300), (50, 300)], False)
 &emsp; Made movement for sprites, which can be animated too. Different kinds of movement include specifying a point the sprite moves to (multiple points can be designated in succession), moving forever in one direction, and moving back and forth forever. Difficulties included being able to make a sprite move in one direction to a point, and then moving to another point ONLY when previous point has been done with. This was hard as Pygame works with a game loop, so one function in the loop would be called continuously. Very happy I was able to make this work, and now I can just call self.moveto((x,y)) for a sprite to move to a point ONLY when it has finished moving to previous points with just ONE LINE. This will be helpful is I have to animate a scene and sprite move onscreen, with minimal coding of the actual movement.
 I can also just play through an animation once (will be helpful for a cool logo at the beginning or an animated scene), though Python is a bit too slow for my taste when handling the frame rate of displaying very large sized pictures.
 <p align="center">
-  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-11-19%20Movement.gif" width="600" title="2-26-19">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-11-19%20Movement.gif" width="600" title="4-10-19">
 </p>
 
 <b> <u> 3/14/19: </u> </b>
 <br>
 &emsp; Created a _class_ for inanimate objects, which each have a text box that pops up (with the animated text) when the player is near the object and pressing either the space key or clicking the mouse. Player can interact with bed, food bowls, fridge, and calendar, each with a unique description.
 <p align="center">
-  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%203-14-19.gif" width="600" title="2-26-19">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%203-14-19.gif" width="600" title="3-14-19">
 </p>
 
 <b> <u> 3/3/19: </u> </b>
@@ -41,7 +41,7 @@ I can also just play through an animation once (will be helpful for a cool logo 
 &emsp; Rendered font animation (one character at a time)with for loop only once by space key or mouse down, and set different frames to be shown of player depending on last direction. Planning to optimize this code more later on.
 <br>
 <p align="center">
-  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%203-3-19.gif" width="600" title="2-26-19">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%203-3-19.gif" width="600" title="3-3-19">
 </p>
 
 <pre id="tmp" style="display: none"> 
