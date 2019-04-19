@@ -1,5 +1,13 @@
 <b> <u> 4/12/19: </u> </b>
 <br>
+&emsp; Split up my original file into multiple files by module to make reading the code easier. Starting to combine the animations and original rpg features together; can animate or loop background characters or objects while also allowing the player to move around by arrow keys. Fixed a small issue with self.changeimage()'s index being out of range due to frame not changing to current direction's animation sequence.
+
+<p align="center">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-18-19.gif" width="600" title="2-26-19">
+</p>
+
+<b> <u> 4/12/19: </u> </b>
+<br>
 &emsp; Streamlined movement to allow for BOTH looped and one-time-animation movements to points with just one function. Points can now also be moved IN SUCCESSION with just ONE LINE. Each directional movement also corresponds to a certain corresponding animation ex. if the object is moving right, the walk sequence for it moving right plays. This will be useful for enemy animations later on and automated pathways.
 I'm very proud of how easy it will be to implement these animations (JUST ONE LINE!), though the base-code itself can be cleaned up and be more efficient, which I will try to do in the future.
 <pre id="tmp" style="display: none"> 
