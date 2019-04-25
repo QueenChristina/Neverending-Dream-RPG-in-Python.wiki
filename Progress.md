@@ -1,7 +1,7 @@
 <b> <u> 4/24/19: </u> </b>
 <br>
 &emsp; Finally figured out how to do collision detection with pygame.sprite.spritecollide(self, group, False) (returns list of collided sprites in the group) and pygame.sprite.collide_rect(Sprite.Player, Sprite.objPerson) (returns bool if True or False). May try using collide_mask(SpriteLeft, SpriteRight) -> point, pygame.sprite.groupcollide(), pygame.sprite.spritecollideany() sometime.
-Trying https://www.pygame.org/docs/ref/mask.html for pixel perfect collision detection next.
+Trying https://www.pygame.org/docs/ref/mask.html and http://renesd.blogspot.com/2017/03/pixel-perfect-collision-detection-in.html for pixel perfect collision detection next.
 <p align="center">
   <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-24-10%20Collision%20Detection.jpg" width="600" title="4-24-19">
 </p>
