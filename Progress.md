@@ -1,3 +1,10 @@
+<b> <u> 4/24/19: </u> </b>
+<br>
+&emsp; Finally figured out how to do collision detection with pygame.sprite.spritecollide(self, group, False) (returns list of collided sprites in the group) and pygame.sprite.collide_rect(Sprite.Player, Sprite.objPerson) (returns bool if True or False). May try using collide_mask(SpriteLeft, SpriteRight) -> point, pygame.sprite.groupcollide(), pygame.sprite.spritecollideany() somtime.
+<p align="center">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-24-10%20Collision%20Detection.jpg" width="600" title="4-24-19">
+</p>
+
 <b> <u> 4/18/19: </u> </b>
 <br>
 &emsp; Split up my original file into multiple files by module to make reading the code easier. Starting to combine the animations and original rpg features together; can animate or loop background characters or objects while also allowing the player to move around by arrow keys. Fixed a small issue with self.changeimage()'s index being out of range due to frame not changing to current direction's animation sequence.
