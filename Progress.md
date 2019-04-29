@@ -1,6 +1,8 @@
 <b> <u> 4/28/19: </u> </b>
 <br>
 &emsp; Perfected preventing sprite overlap with rectangle attributes to sprite by making Player unable to pass over another sprite, and the sprite unable to pass over player (even when both sprite and Player are moving). Also made correct rendering of sprites in layers based on their y position.
+<br>
+&emsp; Red boxes rendered are the rectangles that cannot be overlapped, green rectangles are the area in which the player can interact with the sprite with a mouse click or space key.
 
 <pre id="tmp" style="display: none"> 
 def drawSprites(spriteslist):
@@ -10,8 +12,8 @@ def drawSprites(spriteslist):
 
 
 <p align="center">
-  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-18-19.gif" width="600" title="4-28-19">
-  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-18-19.gif" width="600" title="4-28-19">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-26-19%201.JPG" width="600" title="4-28-19">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-26-19%202.JPG" width="600" title="4-28-19">
 </p>
 
 
