@@ -1,3 +1,20 @@
+<b> <u> 4/28/19: </u> </b>
+<br>
+&emsp; Perfected preventing sprite overlap with rectangle attributes to sprite by making Player unable to pass over another sprite, and the sprite unable to pass over player (even when both sprite and Player are moving). Also made correct rendering of sprites in layers based on their y position.
+
+<pre id="tmp" style="display: none"> 
+def drawSprites(spriteslist):
+    orderedList = sorted(spriteslist, key = lambda a: a.rect.bottom)
+    pygame.sprite.Group(orderedList).draw(DISPLAY)
+</pre>
+
+
+<p align="center">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-18-19.gif" width="600" title="4-28-19">
+  <img src="https://github.com/QueenChristina/Neverending-Dream-RPG-in-Python/blob/master/Pictures/Progress%204-18-19.gif" width="600" title="4-28-19">
+</p>
+
+
 <b> <u> 4/24/19: </u> </b>
 <br>
 &emsp; Finally figured out how to do collision detection with pygame.sprite.spritecollide(self, group, False) (returns list of collided sprites in the group) and pygame.sprite.collide_rect(Sprite.Player, Sprite.objPerson) (returns bool if True or False). May try using collide_mask(SpriteLeft, SpriteRight) -> point, pygame.sprite.groupcollide(), pygame.sprite.spritecollideany() sometime.
