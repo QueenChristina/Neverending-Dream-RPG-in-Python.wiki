@@ -1,3 +1,8 @@
+<b> <u> May: </u> </b>
+<br>
+&emsp; Took a break to start and finish Calculus Zombies, implementing the basic structure constructed so far here. It worked out well, just needs polish and depth (was still somewhat spaghetti code): https://github.com/QueenChristina/Calculus-Zombies. 
+
+<br>
 <b> <u> 4/28/19: </u> </b>
 <br>
 &emsp; Perfected preventing sprite overlap with rectangle attributes to sprite by making Player unable to pass over another sprite, and the sprite unable to pass over player (even when both sprite and Player are moving). Also made correct rendering of sprites in layers based on their y position.
